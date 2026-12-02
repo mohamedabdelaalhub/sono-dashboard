@@ -35,8 +35,8 @@ window.SONO_CONFIG = {
   authMode : 'supabase',
 
   supabase : {
-    url     : 'https://uuijfbpgvtdxgaosqpxo.supabase.co',
-    anonKey : 'sb_publishable_QZ_h12VmRVm7PoK69bKjpg_2ATE1zNj',
+    url     : 'https://api.swnwclinics.com',   // self-hosted on the clinic server since 2026-11-10 (old cloud project closed)
+    anonKey : 'sb_publishable_FB80ujYJoicE5K1kBCABbP_gSZFYFzk',
     schema  : 'legacy_dashboard'
   },
 
